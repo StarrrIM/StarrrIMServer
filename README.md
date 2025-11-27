@@ -37,5 +37,9 @@ StarIM/
 
 
 
+如何运行
 
+```
+    go run cmd/server/main.go
+```
 
